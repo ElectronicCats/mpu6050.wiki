@@ -1,7 +1,6 @@
 Welcome to the mpu6050 wiki!
 
-
-![Ejes MPU6050](https://user-images.githubusercontent.com/40640735/205124002-e5757345-2db9-4ea5-b092-b93ece9e0703.jpg)
+![Ejes_MPU6050-removebg-preview](https://user-images.githubusercontent.com/40640735/217376262-a956ad9e-e993-4f85-886c-69a4aa2d0e07.png)
 
 
 MPU6050 Arduino Library.
