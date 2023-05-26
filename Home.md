@@ -1,11 +1,9 @@
-Welcome to the mpu6050 wiki!
+# Welcome to the MPU6050 wiki!
 
-![Ejes_MPU6050-removebg-preview](https://user-images.githubusercontent.com/40640735/217376262-a956ad9e-e993-4f85-886c-69a4aa2d0e07.png)
+<a href="https://github.com/ElectronicCats/mpu6050/wiki">
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/HunterCatNFC/assets/107638696/43b8fe88-447d-4c2d-9296-4b3aaa50f4ce" height="400" />
+ </p>
+</a>
 
-
-MPU6050 Arduino Library.
-MPU-6050 6-axis accelerometer/gyroscope Arduino Library.
-
-Author: Electronic Cats
-
-Maintainer: Electronic Cats 
+                             MPU6050 6-axis accelerometer/gyroscope Arduino Library.
