@@ -6,4 +6,4 @@
  </p>
 </a>
 
-                             MPU6050 6-axis accelerometer/gyroscope Arduino Library.
+  Arduino Library for MPU6050 6-axis accelerometer/gyroscope. 
